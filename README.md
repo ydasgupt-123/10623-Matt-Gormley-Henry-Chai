@@ -1,0 +1,1 @@
+Prof Matt Gormley & Prof Henry Chai are prominent professors in CMU's school of Computer Science. 10623 is a prominent course centered on Generative AI and building Generative AI models and Technology
